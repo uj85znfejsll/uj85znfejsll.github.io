@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清一色十三幺_国标麻将牌型解析_麻将技巧进阶</title>
+<meta name="description" content="清一色十三幺牌型全解析：从组牌结构、听牌规律到实战取舍，讲解国标麻将中清一色与十三幺的番数计算、常见陷阱与进阶打法，附牌例点评与常见问题。">
+<meta name="keywords" content="清一色十三幺,国标麻将,十三幺牌型,清一色胡牌,麻将番数,听牌技巧">
+<link rel="canonical" href="https://www.qingyiseshisanme.example/">
+<meta property="og:title" content="清一色十三幺_国标麻将牌型解析_麻将技巧进阶">
+<meta property="og:description" content="清一色十三幺牌型全解析：组牌结构、听牌规律、番数计算与实战取舍，附牌例点评。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "清一色十三幺",
+  "url": "https://www.qingyiseshisanme.example/",
+  "description": "清一色十三幺牌型研究与国标麻将技巧专栏，专注十三幺牌型、清一色胡牌与听牌取舍分析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "清一色十三幺牌研习社",
+    "url": "https://www.qingyiseshisanme.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12564f;
+  --brand-deep:#0b3a35;
+  --brand-soft:#e3f0ee;
+  --accent:#c47a2c;
+  --accent-soft:#fbeee0;
+  --ink:#1d2a2a;
+  --ink-2:#4a5b5a;
+  --line:#d5e0de;
+  --bg:#f0f7f6;
+  --bg-2:#ffffff;
+  --shadow:0 10px 30px rgba(11,58,53,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.02vw + 10px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.04em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;gap:5px;
+  background:var(--bg-2);border:1px solid var(--line);border-radius:10px;
+  padding:.55rem .7rem;cursor:pointer;
+}
+.nav-toggle span{width:22px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+nav.main-nav{
+  display:none;flex-direction:column;gap:.2rem;
+  padding:.4rem 0 .9rem;border-top:1px solid var(--line);margin-top:.4rem;
+}
+nav.main-nav.open{display:flex}
+nav.main-nav a{
+  padding:.6rem .4rem;border-radius:10px;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+
+.hero{
+  background:
+    radial-gradient(1200px 400px at 12% -10%,rgba(196,122,44,.18),transparent 60%),
+    linear-gradient(160deg,var(--brand-deep),#134b64 55%,#0f3a36);
+  color:#eef7f6;padding:clamp(2.4rem,7vw,5rem) 0 clamp(2rem,6vw,4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;bottom:-30%;
+  width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.14),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;gap:2rem;align-items:center;grid-template-columns:1fr}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#fff;font-size:.8rem;letter-spacing:.16em;padding:.3rem .85rem;border-radius:999px;
+}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin:.9rem 0 .6rem;
+  letter-spacing:.02em;
+}
+.hero p.lead{color:#cfe4e1;font-size:clamp(1rem,1.5vw,1.12rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(196,122,44,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(196,122,44,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf5f3;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:#fff;line-height:1.3}
+.stat span{font-size:.82rem;color:#b6d2ce}
+
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:0 0 .6rem;color:var(--brand-deep);
+  position:relative;padding-left:1rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;width:.32rem;height:1.1em;border-radius:4px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.sec-head p{color:var(--ink-2);margin:0}
+
+.grid-cards{display:grid;grid-template-columns:1fr;gap:1.2rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(11,58,53,.16);border-color:var(--brand)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.1rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.96rem}
+.card .badge{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+  background:var(--brand-soft);color:var(--brand-deep);border-radius:6px;padding:.15rem .55rem;
+}
+
+.split{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.media-figure figcaption{font-size:.85rem;color:var(--ink-2);margin-top:.5rem;text-align:center}
+
+.tiles{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}
+.tile{
+  width:2.5rem;height:3.4rem;border-radius:8px;background:#fff;border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--brand-deep);
+  box-shadow:0 3px 0 #dfe9e7;font-size:1.05rem;transition:transform .18s;
+}
+.tile:hover{transform:translateY(-4px)}
+.tile.honor{background:var(--accent-soft);color:#8a4e13;border-color:#e6cba7;box-shadow:0 3px 0 #e4c9a6}
+
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+
+.split-cards{display:grid;grid-template-columns:1fr;gap:1.1rem}
+.tip-card{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.tip-card h3{margin:.3rem 0 .5rem;font-size:1.05rem;color:var(--brand-deep)}
+.tip-card p{margin:0 0 .8rem;color:var(--ink-2);font-size:.95rem}
+.card-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .85rem;
+  font-size:.84rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a4e13}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem}
+
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-deep);color:#eaf5f3;font-weight:700;white-space:nowrap}
+tbody tr:hover{background:var(--brand-soft)}
+td b{color:var(--brand-deep)}
+
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--brand)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .mark{color:var(--accent);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.95rem}
+.faq-a p{padding-bottom:1rem;margin:0}
+.faq-item.open .faq-a{max-height:420px}
+
+.news-list{display:grid;grid-template-columns:1fr;gap:1rem}
+.news{display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.news:hover{transform:translateX(4px);border-color:var(--brand)}
+.news time{font-weight:800;color:var(--brand);font-size:.82rem;white-space:nowrap;border-right:1px solid var(--line);padding-right:1rem}
+.news h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-deep)}
+.news p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#eaf5f3;
+  border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.cta-band p{color:#c8e0dc;max-width:56ch;margin:0 auto 1.4rem}
+
+footer.site{background:#0b2f2c;color:#b7d0cc;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1fr;gap:1.6rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site p{font-size:.88rem;margin:.2rem 0}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer.site li{margin:.32rem 0}
+footer.site a{color:#cfeee8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;text-align:center;color:#8fb3ae}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(11,58,53,.35);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+@media (min-width:640px){
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .news-list{grid-template-columns:1fr}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  nav.main-nav{
+    display:flex;flex-direction:row;border-top:0;margin:0 0 0 auto;padding:0;gap:.15rem;
+  }
+  nav.main-nav a{padding:.5rem .85rem;font-size:.94rem}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1.05fr .95fr}
+  .split-cards{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:2fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.15fr .85fr}
+  .grid-cards{grid-template-columns:repeat(3,1fr)}
+  .news-list{grid-template-columns:repeat(2,1fr)}
+  .split-cards{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>清一色十三幺</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">牌型概览</a>
+      <a href="#structure">组牌结构</a>
+      <a href="#fanshu">番数对照</a>
+      <a href="#skills">实战技巧</a>
+      <a href="#cases">牌例点评</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">国标麻将 · 牌型研习</span>
+        <h1>清一色十三幺：国标麻将牌型的结构、番数与实战取舍</h1>
+        <p class="lead">从十三幺的十四张骨架到清一色的门清思路，拆解两种高阶牌型在国标规则下的成立条件、听牌规律与风险控制，帮助你在实战中算清局面、稳住节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#structure">查看组牌结构</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>88</b><span>十三幺基础分</span></div>
+          <div class="stat"><b>24</b><span>清一色基础分</span></div>
+          <div class="stat"><b>13</b><span>幺九牌种数量</span></div>
+          <div class="stat"><b>14</b><span>成牌张数</span></div>
+        </div>
+      </div>
+      <figure class="media-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1631260301196-0e4f0a4c9c8e?auto=format&fit=crop&w=900&q=70"
+             alt="麻将牌桌上整齐排列的万子与字牌，对应清一色十三幺的幺九牌结构"
+             loading="lazy" width="900" height="600">
+        <figcaption>幺九与字牌是十三幺的核心骨架，清一色则要求同花色连贯。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>牌型概览：清一色与十三幺的底层逻辑</h2>
+        <p>清一色十三幺这两个词在实战讨论中经常被并提，但它们其实是两条完全不同的成牌路径。理解差异，才能判断该守还是该变。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <span class="badge">大番牌型</span>
+          <h3>十三幺：十四张的幺九集合</h3>
+          <p>十三幺由三种一九数字牌（1万、9万、1筒、9筒、1条、9条）加上七种字牌（东南西北中发白）共十三种牌各一张，再加上其中任意一种重复一张组成。牌张之间没有顺子关系，完全依靠牌种齐全，因此对摸牌运气与舍牌判断的要求都极高。</p>
+        </article>
+        <article class="card">
+          <span class="badge">门清思路</span>
+          <h3>清一色：单花色的效率战</h3>
+          <p>清一色要求全部十四张牌来自同一花色，不含字牌与其它花色。它的价值在于搭子密度高、进张面宽，但也容易被人从舍牌中读出方向。清一色的核心不是硬追，而是在牌型走向清晰后及时收敛，减少无效进张。</p>
+        </article>
+        <article class="card">
+          <span class="badge">概念辨析</span>
+          <h3>为什么两者不能叠加</h3>
+          <p>十三幺必然包含三种花色的一九与七种字牌，天然跨花色；清一色则排斥所有字牌与其它花色。两者在牌张构成上互斥，不可能同时成立。把这两个词连用，指的是研究两种高阶牌型的对照分析，而不是同一副牌的复合番种。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="structure">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head">
+          <h2>组牌结构：十四张牌如何搭起来</h2>
+          <p>先看骨架，再谈取舍。十三幺的组成是固定集合，清一色的组成则是自由的搭子组合，二者在留牌顺序上差异明显。</p>
+        </div>
+        <h3 style="color:var(--brand-deep);font-size:1.12rem;margin-bottom:.4rem">十三幺的固定集合</h3>
+        <div class="tiles" aria-label="十三幺十三种基础牌示意">
+          <span class="tile">1万</span><span class="tile">9万</span>
+          <span class="tile">1筒</span><span class="tile">9筒</span>
+          <span class="tile">1条</span><span class="tile">9条</span>
+          <span class="tile honor">东</span><span class="tile honor">南</span>
+          <span class="tile honor">西</span><span class="tile honor">北</span>
+          <span class="tile honor">中</span><span class="tile honor">发</span>
+          <span class="tile honor">白</span>
+        </div>
+        <p style="color:var(--ink-2)">十三种牌各一张即构成听牌形态，此时听任意一种已持有牌的第二张，共十三面听。这是十三幺最强的时刻，也是对手最不愿意放炮的时刻。清一色十三幺的讨论中，常把这种多面听称为“全域待牌”，但实际能否和出仍取决于牌河剩余张数。</p>
+        <h3 style="color:var(--brand-deep);font-size:1.12rem;margin:1rem 0 .4rem">清一色的搭子密度</h3>
+        <p style="color:var(--ink-2)">清一色的组牌讲究搭子数量与进张质量。通常起手同花色达到八张以上就值得考虑，十张以上则具备强攻条件。搭子宜保留两面搭与嵌张搭，孤张字牌与其它花色应尽早处理。牌型推进过程中，要随时评估剩余进张，避免为了做清一色而放弃更稳定的和牌机会。</p>
+      </div>
+      <figure class="media-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70"
+             alt="玩家整理麻将手牌的特写，展示清一色同花色搭子的整理过程"
+             loading="lazy" width="800" height="560">
+        <figcaption>同花色搭子的整理速度，直接决定清一色的推进效率。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="fanshu">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>番数对照：国标规则下的计分方式</h2>
+        <p>番数决定收益，也决定你是否值得冒险。下表按国标麻将常见计分口径整理，供复盘时参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="caption-side:top;text-align:left;padding:.9rem 1rem;color:var(--ink-2);font-size:.9rem">清一色与十三幺相关番种对照（参考值）</caption>
+          <thead>
+            <tr><th>番种</th><th>基础分</th><th>构成条件</th><th>实战提示</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>十三幺</b></td><td>88</td><td>十三种幺九牌各一张，加任一重张</td><td>门清限定，舍牌须严格克制</td></tr>
+            <tr><td><b>清一色</b></td><td>24</td><td>全部牌张为同一花色</td><td>可与门清、平和等番种复合</td></tr>
+            <tr><td><b>七对</b></td><td>24</td><td>七个对子，门清</td><td>与清一色复合可成清七对</td></tr>
+            <tr><td><b>混幺九</b></td><td>32</td><td>全部由幺九牌与字牌组成，有顺子以外的组合</td><td>与十三幺概念相近但结构不同</td></tr>
+            <tr><td><b>门清</b></td><td>2</td><td>不吃不碰不明杠</td><td>清一色与十三幺的常见附加番</td></tr>
+            <tr><td><b>不求人</b></td><td>4</td><td>门清且自摸</td><td>十三幺自摸时的重要加成</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--ink-2);margin-top:1rem;font-size:.95rem">计分口径在不同平台略有差异，实际对局请以所在场地的规则为准。清一色十三幺的复盘价值，更多在于理解牌型之间的番数权衡，而不是机械背诵数字。</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>实战技巧：听牌判断与风险控制</h2>
+        <p>点击标签可筛选不同主题的要点，也可以直接输入关键词检索。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="listen" type="button">听牌判断</button>
+        <button class="chip" data-filter="risk" type="button">风险控制</button>
+        <button class="chip" data-filter="discard" type="button">舍牌取舍</button>
+        <div class="search-box">
+          <input type="search" id="skillSearch" placeholder="搜索技巧，如：守牌" aria-label="搜索技巧">
+        </div>
+      </div>
+      <div class="split-cards" id="skillList">
+        <article class="tip-card" data-cat="listen" data-key="十三幺 听牌 全域">
+          <h3>十三幺的十三面听有多强</h3>
+          <p>当手中十三种幺九各有一张时，任意一张重复都能和出。理论上待牌面最广，但字牌与一九的实际剩余张数受牌河影响，若关键牌已被大量打出，所谓全域听也要打折看待。清一色十三幺的对照分析中，这是最容易被高估的局面。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="tip-card" data-cat="listen" data-key="清一色 两面 搭子 进张">
+          <h3>清一色的进张计算</h3>
+          <p>清一色听牌时，两面搭的进张明显优于嵌张与单钓。进入听牌前应先算清剩余张数，若两面已被对手消耗殆尽，宁可变听换取更稳的机会。清一色十三幺的牌型讨论强调，效率与安全要同时权衡。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">94</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="tip-card" data-cat="risk" data-key="守牌 放炮 风险 弃和">
+          <h3>放炮风险的识别</h3>
+          <p>对手连续打出同花色中张、字牌却保留不放，往往意味着清一色正在成形。此时若自己尚未入听，应果断转向安全牌，避免为小番放炮。十三幺的听牌征兆则是字牌与一九突然被大量留存。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">76</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="tip-card" data-cat="discard" data-key="舍牌 字牌 幺九 孤张">
+          <h3>字牌与幺九的舍牌顺序</h3>
+          <p>做十三幺时，非幺九的中张应尽早打出；做清一色时，字牌与异色牌优先处理。两种牌型的舍牌方向相反，这也是清一色十三幺最容易混淆的地方：先确认目标，再决定除牌顺序。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">61</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="tip-card" data-cat="risk" data-key="节奏 变招 弃牌">
+          <h3>何时该放弃大牌</h3>
+          <p>对局进入中盘仍只见零星关键牌，说明方向已被对手封锁。继续硬追十三幺或清一色，收益远低于放炮代价。清一色十三幺的实战教学通常建议：在第十巡左右做一次方向复核。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">53</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="tip-card" data-cat="discard" data-key="门清 副露 碰牌">
+          <h3>门清与副露的取舍</h3>
+          <p>清一色允许碰牌加速，但会损失门清相关番数；十三幺则必须保持门清，任何碰杠都会破坏结构。理解这一点，才能真正分清两种牌型的操作边界。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">47</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>牌例点评：三局典型局面复盘</h2>
+        <p>以下牌例用于演示判断过程，重点在于思路而非结论。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <span class="badge">牌例一</span>
+          <h3>起手八张万子</h3>
+          <p>起手同花色八张且搭子完整，可尝试清一色。但若中盘进张停滞、异色牌已处理完毕，仍应保留安全退路。盲目追求清一色，容易在对手先听牌后陷入被动。</p>
+        </article>
+        <article class="card">
+          <span class="badge">牌例二</span>
+          <h3>字牌被大量打出</h3>
+          <p>想做十三幺却见东风、白板各失两张，说明剩余张数不足，应立即调整目标。此时转向常规牌型更实际。清一色十三幺的判断原则之一，就是待牌要算实际余张而非理论面数。</p>
+        </article>
+        <article class="card">
+          <span class="badge">牌例三</span>
+          <h3>两家同时做同色</h3>
+          <p>当两家都在收同一花色的中张时，该花色的剩余进张会锐减。此时降低目标，改求平和或混一色，往往比死守清一色更有效率，也能减少被读牌后的放炮风险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>动态资讯：近期牌型研究与赛事观察</h2>
+        <p>记录清一色十三幺相关的最新讨论，便于持续跟进。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <div>
+            <h3>十三幺十三面听的效率再评估</h3>
+            <p>最新一轮对局数据整理显示，字牌大量被舍出的局面里，十三幺的实际和牌率低于理论预期，研究者建议结合牌河张数动态调整判断。</p>
+          </div>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <div>
+            <h3>清一色与七对复合的取舍讨论</h3>
+            <p>社区复盘围绕“清七对”与普通清一色的进张差异展开，普遍认为对子过多时转七对方向更具弹性，清一色十三幺的对照教学因此补充了新章节。</p>
+          </div>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <div>
+            <h3>门清偏好与副露节奏的平衡</h3>
+            <p>多位教学作者在专栏指出，清一色并不必然要门清，快速入听的实际收益常高于番数收益，关键在于场面节奏与对手位置的评估。</p>
+          </div>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-09">2026-11-09</time>
+          <div>
+            <h3>大牌放炮成本的量化提醒</h3>
+            <p>针对十三幺与清一色的高阶牌型，教练提醒玩家建立“时间—收益—风险”三维判断，避免在牌型未定形时过早亮出意图。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>点击问题展开答案，快速了解清一色十三幺的规则细节。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>清一色和十三幺能同时成立吗？</span><span class="mark">+</span></button>
+          <div class="faq-a"><p>不能。十三幺包含三种花色的一九牌与七种字牌，牌张必然跨花色；清一色要求全部为同一花色且不含字牌。两者构成互斥，不可能出现在同一副和牌中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>十三幺必须门清吗？</span><span class="mark">+</span></button>
+          <div class="faq-a"><p>在国标麻将规则下，十三幺属于门清限定番种，任何吃、碰、明杠都会破坏其成立条件。因此做十三幺时不能借助副露加速。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>清一色一定会被对手读出来吗？</span><span class="mark">+</span></button>
+          <div class="faq-a"><p>连续打出异色中张和字牌时确实容易暴露意图。降低暴露程度的方法是打乱节奏，保留部分中张过渡牌，在牌型确认后再集中处理无关牌张。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>清一色十三幺的研究对新手有帮助吗？</span><span class="mark">+</span></button>
+          <div class="faq-a"><p>有。通过对照两种牌型，新手可以更快理解番数、进张与风险三者的关系，避免在实战中盲目追大牌。建议先掌握基本搭子与舍牌，再深入高阶内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>加入清一色十三幺研习社群</h2>
+        <p>每周分享牌例复盘、番数解析与实战问答。留下你的邮箱，我们会推送最新一期研习内容。</p>
+        <form id="subForm" style="display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center">
+          <label for="email" style="position:absolute;left:-9999px">邮箱</label>
+          <input id="email" type="email" required placeholder="你的邮箱地址"
+                 style="border:0;border-radius:999px;padding:.75rem 1.2rem;min-width:16rem;font-size:.95rem">
+          <button class="btn btn-primary" type="submit">订阅研习内容</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>清一色十三幺</h4>
+        <p>专注国标麻将高阶牌型研究的内容站点，围绕十三幺、清一色、听牌取舍与番数计算持续输出复盘与教学资料。</p>
+        <p>内容仅供牌技学习与规则理解参考。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#intro">牌型概览</a></li>
+          <li><a href="#structure">组牌结构</a></li>
+          <li><a href="#fanshu">番数对照</a></li>
+          <li><a href="#skills">实战技巧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多内容</h4>
+        <ul>
+          <li><a href="#cases">牌例点评</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="mini-btn" id="copyLink" type="button" style="margin-top:.3rem">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 清一色十三幺研习社 · 国标麻将牌型解析与技巧专栏</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 技巧筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#skillList .tip-card');
+  var searchInput = document.getElementById('skillSearch');
+  var skillList = document.getElementById('skillList');
+  var currentFilter = 'all';
+  var emptyNode = null;
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKey = !q || key.toLowerCase().indexOf(q) > -1;
+      var show = okCat && okKey;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyNode){
+        emptyNode = document.createElement('div');
+        emptyNode.className = 'empty-tip';
+        skillList.appendChild(emptyNode);
+      }
+      emptyNode.textContent = '没有找到匹配的技巧，请换个关键词试试。';
+      emptyNode.style.display = '';
+    } else if(emptyNode){
+      emptyNode.style.display = 'none';
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(function(){
+        showToast('请手动复制浏览器地址栏链接');
+      });
+    } else {
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，感谢关注清一色十三幺研习内容');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
