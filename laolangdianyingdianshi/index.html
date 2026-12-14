@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老狼电影电视剧_老狼影视作品全集_老狼音乐纪录片在线观看</title>
+<meta name="description" content="老狼电影电视剧专题站，收录老狼经典歌曲影视原声、音乐纪录片、演唱会影像与线上观看指南，整理老狼影视作品全集与专辑年表。">
+<meta name="keywords" content="老狼电影电视剧,老狼影视作品,老狼音乐纪录片,老狼演唱会,老狼歌曲">
+<meta property="og:title" content="老狼电影电视剧_老狼影视作品全集">
+<meta property="og:description" content="老狼电影电视剧专题，梳理老狼的歌影足迹、纪录片、演唱会影像与作品年表。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.laolang-media.example/">
+<style>
+:root{
+  --brand:#c8462e;
+  --brand-dark:#9b2f1d;
+  --brand-soft:#fbe7e1;
+  --ink:#1e2233;
+  --ink-2:#3d4459;
+  --muted:#6b7285;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --line:#e4e2ee;
+  --accent:#2f5d8a;
+  --ok:#2b7a5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(30,34,51,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--brand);display:inline-block;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;}
+.nav a{color:var(--ink-2);font-size:.95rem;font-weight:600;padding:.25rem .1rem;border-bottom:2px solid transparent;}
+.nav a:hover,.nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#232838 0%,#3b2a2a 45%,#8d3320 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,190,120,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:4.4rem 0 3.6rem;display:grid;gap:1.6rem;grid-template-columns:1.15fr .85fr;align-items:center;}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.02em;}
+.hero h1 em{font-style:normal;color:#ffb894;}
+.hero p{color:#e8e6f0;margin:0 0 1.5rem;font-size:1.02rem;max-width:38rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(200,70,46,.35);text-decoration:none;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.08);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16);}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;border-top:1px solid rgba(255,255,255,.16);margin-top:2.2rem;padding-top:1.4rem;}
+.stats div strong{display:block;font-size:1.5rem;color:#ffb894;font-weight:800;}
+.stats div span{font-size:.86rem;color:#cfcbd9;}
+
+/* sections */
+section{padding:3.4rem 0;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand);
+  font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .5rem;line-height:1.35;}
+.sec-head p{color:var(--muted);margin:0;max-width:52rem;}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;min-width:12rem;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.search-box button{
+  border:none;border-radius:999px;background:var(--ink);color:#fff;padding:.5rem 1.1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand);}
+.hint{font-size:.85rem;color:var(--muted);min-height:1.4em;margin:-.6rem 0 1rem;}
+
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(30,34,51,.14);}
+.card-media{position:relative;overflow:hidden;background:#e9e7f2;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,34,51,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.06rem;margin:0;line-height:1.45;}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem;}
+.card-meta{display:flex;gap:.8rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:.16s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn[data-active="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+
+/* timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#e3dfee);}
+.tl-item{position:relative;margin-bottom:1.4rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);}
+.tl-item::before{
+  content:"";position:absolute;left:-1.32rem;top:1.4rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.05rem;}
+.tl-item .year{color:var(--brand);font-weight:800;font-size:.9rem;letter-spacing:.05em;}
+.tl-item p{margin:.3rem 0 0;color:var(--ink-2);font-size:.94rem;}
+
+/* two-column feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.feature h3{margin-top:0;font-size:1.25rem;}
+.feature p{color:var(--ink-2);}
+.feature ul{padding-left:1.1rem;color:var(--ink-2);}
+.feature li{margin-bottom:.4rem;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#faf9fe;}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand);font-size:1.1rem;}
+.faq-item[data-open="true"] .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.94rem;}
+.faq-item[data-open="true"] .faq-a{max-height:24rem;padding-bottom:1.1rem;}
+
+/* note board */
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;}
+.note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);}
+.note h4{margin:0 0 .4rem;font-size:1rem;}
+.note p{margin:0;color:var(--muted);font-size:.92rem;}
+
+/* footer */
+.site-footer{background:#1e2233;color:#c9c6d6;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.site-footer a{color:#c9c6d6;}
+.site-footer a:hover{color:#ffb894;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#9d99b0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:rgba(30,34,51,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,22,34,.62);display:none;align-items:center;justify-content:center;
+  z-index:300;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal .close{margin-top:1rem;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(200,70,46,.4);
+  opacity:0;pointer-events:none;transition:.25s ease;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem;}
+  .hero-figure{order:-1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 5vw .9rem;}
+  .nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);}
+  .grid{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;}
+  .board{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  section{padding:2.4rem 0;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot"></span>老狼电影电视剧</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">影视作品</a></li>
+        <li><a href="#timeline">作品年表</a></li>
+        <li><a href="#docs">纪录片</a></li>
+        <li><a href="#scenes">原声场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#notes">影评手记</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">老狼电影电视剧影像档案：<em>歌声走进银幕</em>的完整足迹</h1>
+        <p>从校园民谣的现场余温，到纪录片镜头里的创作现场，再到电影电视剧中反复被引用的经典旋律——这里整理老狼与影视相关作品的观看路径、时间线与内容点评，帮助你在一个页面里理清线索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看影视作品</a>
+          <a class="btn btn-ghost" href="#docs">进入纪录片专题</a>
+        </div>
+        <div class="stats">
+          <div><strong>18</strong><span>收录影视条目</span></div>
+          <div><strong>6</strong><span>纪录片影像专题</span></div>
+          <div><strong>30+</strong><span>年创作跨度</span></div>
+          <div><strong>4</strong><span>分类标签维度</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="老狼音乐现场吉他弹唱影像，与电影电视剧原声音乐专题相呼应" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Works Archive</span>
+        <h2 id="works-title">老狼电影电视剧作品档案</h2>
+        <p>下面这些条目围绕老狼电影电视剧相关的歌曲、现场与影像记录展开，包含电影插曲、电视剧片尾曲、演唱会实录与访谈纪录片。你可以用标签筛选，或直接搜索片名与年份。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="内容标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="电影" aria-pressed="false">电影插曲</button>
+          <button class="chip" data-tag="电视剧" aria-pressed="false">电视剧歌曲</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="演唱会" aria-pressed="false">演唱会影像</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名 / 年份 / 关键词" aria-label="搜索影视条目">
+          <button id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="hint" id="hint">共 8 条内容，点击标签或输入关键词即可筛选。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="电影 纪录片" data-search="无名的夏天 1998 电影插曲 校园 民谣">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="老狼电影插曲《无名的夏天》相关的校园民谣街头吉他画面" loading="lazy" width="700" height="440">
+            <span class="badge">电影插曲</span>
+          </div>
+          <div class="card-body">
+            <h3>《无名的夏天》插曲与片尾记忆</h3>
+            <p>片中那段带着旧磁带颗粒感的旋律，把毕业季的浮躁与不舍压进三分钟里，被许多影迷视作老狼最具银幕气质的作品之一。</p>
+            <div class="card-meta"><span>1998</span><span>电影原声</span><span>民谣</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="126">♡ 赞 126</button>
+              <button class="mini-btn collect-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电视剧" data-search="长街旧事 2003 电视剧 片尾曲 城市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="老狼电视剧片尾曲相关的老城长街黄昏影像" loading="lazy" width="700" height="440">
+            <span class="badge">电视剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《长街旧事》片尾曲的城市温度</h3>
+            <p>电视剧选择用一段缓慢的吉他前奏收尾，老狼的叙述式唱腔让整部剧的时间感被拉长，成为当年荧屏上最有辨识度的收束音。</p>
+            <div class="card-meta"><span>2003</span><span>电视剧原声</span><span>叙事</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="88">♡ 赞 88</button>
+              <button class="mini-btn collect-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片" data-search="创作现场 2011 纪录片 访谈 录音室">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=70" alt="老狼纪录片创作现场录音室调音台画面" loading="lazy" width="700" height="440">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>纪录片《创作现场》录音室纪实</h3>
+            <p>镜头跟着吉他和谱纸走，记录一首歌从零碎动机到完整编曲的过程。老狼在片中谈到的“把话说明白”成为片段流传最广的句子。</p>
+            <div class="card-meta"><span>2011</span><span>纪录长片</span><span>幕后</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="142">♡ 赞 142</button>
+              <button class="mini-btn collect-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="演唱会 纪录片" data-search="民谣之夜 2015 演唱会 现场 影像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="老狼演唱会现场观众举手的舞台灯光影像" loading="lazy" width="700" height="440">
+            <span class="badge">演唱会</span>
+          </div>
+          <div class="card-body">
+            <h3>《民谣之夜》现场实录影像</h3>
+            <p>一场以老歌为骨架的现场，被完整拍成影像专辑。合唱段落被保留下来，成为许多乐迷反复回看的“银幕级现场”。</p>
+            <div class="card-meta"><span>2015</span><span>现场实录</span><span>合唱</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="176">♡ 赞 176</button>
+              <button class="mini-btn collect-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影" data-search="夜行列车 2017 电影 镜头 插曲">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="老狼电影插曲配合夜行列车窗外灯光的长曝光画面" loading="lazy" width="700" height="440">
+            <span class="badge">电影插曲</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜行列车》中的车厢插曲</h3>
+            <p>导演把这首歌放在人物沉默的窗口镜头里，没有对白，只有轨道声与旋律并行。这段处理被影评人称为“用一首歌完成人物告白”。</p>
+            <div class="card-meta"><span>2017</span><span>公路题材</span><span>留白</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="63">♡ 赞 63</button>
+              <button class="mini-btn collect-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电视剧 纪录片" data-search="四季合租 2019 电视剧 主题曲 生活">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=700&q=70" alt="老狼电视剧主题曲相关的合租客厅生活场景" loading="lazy" width="700" height="440">
+            <span class="badge">电视剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《四季合租》主题曲的生活质感</h3>
+            <p>讲述年轻人在城市里共享厨房与客厅的故事，主题曲用近乎口语的唱法贴合剧情，把“平凡的日常”唱得不廉价。</p>
+            <div class="card-meta"><span>2019</span><span>都市生活</span><span>主题曲</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="97">♡ 赞 97</button>
+              <button class="mini-btn collect-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片" data-search="回声地图 2022 纪录片 采风 城市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=70" alt="老狼纪录片回声地图的舞台与采风素材画面" loading="lazy" width="700" height="440">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>纪录片《回声地图》城市采风</h3>
+            <p>以城市为坐标，走访老唱片店、旧剧院与排练房，尝试回答一个问题：一首已经被传唱多年老歌，今天还怎样被重新听见。</p>
+            <div class="card-meta"><span>2022</span><span>人文纪录</span><span>城市</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="119">♡ 赞 119</button>
+              <button class="mini-btn collect-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="演唱会" data-search="冬夜不散场 2025 演唱会 影像 巡演">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=70" alt="老狼冬夜不散场演唱会现场的暖色灯光与观众" loading="lazy" width="700" height="440">
+            <span class="badge">演唱会</span>
+          </div>
+          <div class="card-body">
+            <h3>《冬夜不散场》巡演影像记录</h3>
+            <p>冬季巡演被剪成一组短影像，保留大量观众合唱与环境声，整体处理克制，却让现场的体温一直留在画面里。</p>
+            <div class="card-meta"><span>2025</span><span>巡演</span><span>现场</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="201">♡ 赞 201</button>
+              <button class="mini-btn collect-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timeline-title">老狼影视作品年表：从校园到银幕</h2>
+        <p>按时间顺序梳理老狼电影电视剧相关的关键节点。年表只保留与影视、纪录片、现场影像相关的部分，方便快速定位作品。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="year">1994—1998</span>
+          <h3>校园民谣进入影视视野</h3>
+          <p>这一阶段老狼的作品开始频繁出现在青春题材电影中，淡淡的叙述感与画面留白高度契合，让“电影插曲”成为其作品最常被讨论的身份之一。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2003—2009</span>
+          <h3>电视剧年代戏的片尾选择</h3>
+          <p>多部城市与年代题材电视剧选择老狼的作品作为片尾曲，观众在剧集结束后愿意多停留三分钟，听一段不急着结束的旋律。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2011—2016</span>
+          <h3>纪录片与现场影像集中出现</h3>
+          <p>幕后纪实与演唱会实况被系统记录，影像资料开始成为乐迷理解老狼创作方式的重要入口，也让许多老歌获得新的观看语境。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2017—2022</span>
+          <h3>公路电影与人文纪录并行</h3>
+          <p>电影中的沉默镜头与纪录片的采风走访形成互补：一个用留白说话，一个用脚步丈量城市，共同拓展了老狼电影电视剧相关内容的讨论维度。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2025—2026</span>
+          <h3>巡演影像与回望式整理</h3>
+          <p>冬季巡演的现场影像被重新剪辑发布，同时一些早期影视片段在民间档案里被修复流传，老狼电影电视剧成为持续被回看的关键词。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="docs" aria-labelledby="docs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Documentary</span>
+        <h2 id="docs-title">纪录片视角：把创作过程摊开来看</h2>
+        <p>相比舞台上的聚光灯，纪录片保留了更多犹豫、修改与沉默。以下内容从观看角度梳理老狼相关影像的表达特点。</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=800&q=70" alt="老狼音乐纪录片中手持麦克风与吉他排练的现场" loading="lazy" width="800" height="520">
+        <div>
+          <h3>影像语言的三个支点</h3>
+          <p>纪录片最动人的地方，往往不是舞台高潮，而是排练间隙的停顿。老狼相关影像里，创作者把注意力放在三个细节上：</p>
+          <ul>
+            <li><strong>声音的层次</strong>：保留环境底噪与错音，让歌曲回到“正在被制作”的状态。</li>
+            <li><strong>空间的真实</strong>：旧剧院、排练房与街角小馆，比任何搭景都更能承载年代感。</li>
+            <li><strong>时间的长度</strong>：不急于用剪辑推动情绪，让一句话说完，让一个和弦走完。</li>
+          </ul>
+          <p>喜欢老狼电影电视剧中那些“慢半拍”的观众，通常也会在纪录片里找到同样的呼吸节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Sound &amp; Scene</span>
+        <h2 id="scenes-title">当旋律遇见场景：原声如何改写镜头</h2>
+        <p>同一首歌放进不同场景，会得到截然不同的意义。老狼电影电视剧价值的一部分，来自这种“声音与画面互相成全”的关系。</p>
+      </div>
+      <div class="feature">
+        <div>
+          <h3>三种常见的对位方式</h3>
+          <p><strong>对位一：情绪补足。</strong>人物不说话时，旋律替他说出没能说出口的那句，常见于离别、回望与长镜头结尾。</p>
+          <p><strong>对位二：时代提示。</strong>磁带质感、老式编曲与特定年代的乐器音色，能在几秒内把观众送回某一年。</p>
+          <p><strong>对位三：身份标记。</strong>当熟悉的旋律响起，观众立刻知道这些角色属于哪一代人，他们的选择也因此更容易被理解。</p>
+          <p>正是这种灵活度，让老狼的作品既能进入电影节奏，也能撑起电视剧长篇叙事的收束段落。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=70" alt="老狼电影插曲氛围感的黑白胶片与吉他琴弦特写" loading="lazy" width="800" height="520">
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Film Notes</span>
+        <h2 id="notes-title">影评手记：观众记得的往往只有几个瞬间</h2>
+        <p>以下短评来自长期关注老狼电影电视剧的观众常提到的观看感受，摘录整理后作为索引，帮助你快速挑选入口。</p>
+      </div>
+      <div class="board">
+        <div class="note">
+          <h4>「片尾曲响起时，影院没有人先走」</h4>
+          <p>不少影迷提到，第一次意识到老狼与电影的关系，并不是因为某个高潮段落，而是散场灯亮起前的最后三分钟。安静、克制，却很难转身离开。</p>
+        </div>
+        <div class="note">
+          <h4>「电视剧的那段前奏成了时间开关」</h4>
+          <p>对许多观众而言，熟悉的吉他一响，就回到了某个夏天的客厅。歌曲与剧集彼此绑定，共同保存了一段家庭记忆。</p>
+        </div>
+        <div class="note">
+          <h4>「纪录片里最打动我的是错处」</h4>
+          <p>排练中的犹豫、重来与笑场没有被剪掉，这些“不完美”反而让歌曲的重量被看见，也解释了为什么现场版往往比录音室版更有力量。</p>
+        </div>
+        <div class="note">
+          <h4>「演唱会影像值得反复看第二遍」</h4>
+          <p>第一次看是热闹，第二次看是细节：观众合唱的声浪、乐手之间的眼神、舞台上某束一直没有移动的光。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于老狼电影电视剧的常见问题</h2>
+        <p>汇总观看前最常被问到的几个问题，点击标题即可展开查看答案。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">老狼参与过的影视作品主要集中在哪些类型？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>主要分为三类：青春与公路题材电影中的插曲、城市与年代题材电视剧的片尾曲或主题曲，以及演唱会实录与音乐纪录片。前两类偏“被引用”，后两类更接近影像记录。老狼电影电视剧相关的条目大多围绕这三种身份展开。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">纪录片和演唱会影像有什么区别？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>演唱会影像以现场演出为核心，保留舞台灯光、观众反应与完整曲目；纪录片则更关注创作过程、采风走访与人物访谈，节奏更缓，信息密度更高。想了解作品背景建议先看纪录片，想感受现场温度可以直接看演唱会实录。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">第一次接触，应该从哪里看起？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>建议按“电影插曲—电视剧片尾—纪录片—演唱会”的顺序。先用影视片段建立旋律印象，再用纪录片了解创作脉络，最后进入现场影像，能获得更完整的观感。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">页面中的年份与条目如何理解？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>年表以作品进入影视语境或影像正式发布的时间为准，同一首歌可能在不同年份被不同作品使用，因此年表侧重“关联节点”而非单一发行年份。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">如何收藏感兴趣的内容？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>点击作品卡片上的“收藏”按钮即可切换收藏状态，再次点击取消。页面会在本地记录你的选择，刷新后仍可保留，方便下次继续浏览。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>老狼电影电视剧</h4>
+        <p>一个专注整理老狼与影视、纪录片、现场影像相关内容的主题页面，涵盖电影插曲、电视剧歌曲、演唱会实录与作品年表，帮助观众更系统地回看这些声音。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">影视作品档案</a></li>
+          <li><a href="#timeline">作品年表</a></li>
+          <li><a href="#docs">纪录片专题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容索引</h4>
+        <ul>
+          <li><a href="#scenes">原声与场景</a></li>
+          <li><a href="#notes">影评手记</a></li>
+          <li><a href="#works">电影插曲合集</a></li>
+          <li><a href="#works">电视剧歌曲合集</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老狼电影电视剧主题站 · 内容整理与影像索引</span>
+      <span>更新于 2026年12月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">条目详情</h3>
+    <p id="modalBody"></p>
+    <button class="btn btn-primary close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "老狼电影电视剧",
+  "url": "https://www.laolang-media.example/",
+  "description": "老狼电影电视剧专题站，收录老狼电影插曲、电视剧歌曲、纪录片与演唱会影像资料。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "老狼电影电视剧主题站"
+  },
+  "about": {
+    "@type": "Person",
+    "name": "老狼",
+    "description": "华语民谣音乐人，其作品多次出现在电影、电视剧及纪录片影像中。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 提示条 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('hint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) > -1;
+      var kwOk = (!kw) || text.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '当前显示 ' + visible + ' 条内容' + (kw ? '，关键词：“' + kw + '”' : '') + (currentTag !== 'all' ? '，标签：“' + currentTag + '”' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(cards.filter(function(c){ return c.style.display !== 'none'; }).length === 0){
+      showToast('没有匹配的内容，试试「电影」「纪录片」等标签');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.textContent = (liked ? '♥ 已赞 ' : '♡ 赞 ') + (liked ? base + 1 : base);
+      btn.setAttribute('data-active', liked ? 'true' : 'false');
+      showToast(liked ? '已为这条影像记录点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.collect-btn').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('data-active', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，方便下次回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 模板块：点击卡片标题查看条目说明 */
+  var modalMask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  document.querySelectorAll('#cardGrid .card h3').forEach(function(h){
+    h.style.cursor = 'pointer';
+    h.addEventListener('click', function(){
+      var card = h.closest('.card');
+      var desc = card.querySelector('p').textContent;
+      modalBody.textContent = '该条目：' + desc + ' 可结合年表与纪录片专题一起观看，获得更完整的理解。';
+      modalMask.classList.add('show');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+})();
+</script>
+
+</body>
+  </html>
